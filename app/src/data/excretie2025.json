@@ -1,0 +1,197 @@
+{
+"bron": "Excretienormen per Rav-diercategorie (WUM 2023 / CBS), overgenomen uit BRP_EmissieGewassen v6, data/mestplaatsing/excretienormen_rav_2025.csv",
+"rijen": [
+{
+"prefix": "A1",
+"diersoort": "Melk- en kalfkoeien ouder dan 2 jaar",
+"n_kg": 148.9,
+"p2o5_kg": 39.7,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 incl. droogstaand"
+},
+{
+"prefix": "A2",
+"diersoort": "Zoogkoeien ouder dan 2 jaar",
+"n_kg": 98.2,
+"p2o5_kg": 31.2,
+"mesttype": "drijfmest",
+"opm": "WUM 2023"
+},
+{
+"prefix": "A3",
+"diersoort": "Vrouwelijk jongvee tot 2 jaar",
+"n_kg": 55.0,
+"p2o5_kg": 17.5,
+"mesttype": "drijfmest",
+"opm": "Gewogen gemiddelde < 2 jr WUM 2023"
+},
+{
+"prefix": "A4",
+"diersoort": "Vleeskalveren tot circa 8 maanden",
+"n_kg": 28.9,
+"p2o5_kg": 10.8,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 gemiddeld"
+},
+{
+"prefix": "A6",
+"diersoort": "Vleesstieren en overig vleesvee 8-24 maanden",
+"n_kg": 68.3,
+"p2o5_kg": 21.0,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 — Rav-indeling gecorrigeerd 2026-10-13: waarde van voormalige regel A5"
+},
+{
+"prefix": "A7",
+"diersoort": "Fokstieren en overig rundvee ouder dan 2 jaar",
+"n_kg": 82.9,
+"p2o5_kg": 26.1,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 — Rav-indeling gecorrigeerd 2026-10-13: waarde van voormalige regel A6/A7"
+},
+{
+"prefix": "B",
+"diersoort": "Schapen",
+"n_kg": 9.5,
+"p2o5_kg": 3.9,
+"mesttype": "vaste mest",
+"opm": "WUM 2023 volwassen ooi"
+},
+{
+"prefix": "C",
+"diersoort": "Geiten (waarde melkgeiten)",
+"n_kg": 17.5,
+"p2o5_kg": 5.3,
+"mesttype": "vaste mest",
+"opm": "WUM 2023"
+},
+{
+"prefix": "D11",
+"diersoort": "Gespeende biggen (biggenopfok)",
+"n_kg": 4.1,
+"p2o5_kg": 1.7,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 — Rav-indeling gecorrigeerd 2026-10-13: stond als D3"
+},
+{
+"prefix": "D1",
+"diersoort": "Zeugen (kraam/guste/dragend)",
+"n_kg": 22.5,
+"p2o5_kg": 8.2,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 incl. dekberen"
+},
+{
+"prefix": "D2",
+"diersoort": "Dekberen",
+"n_kg": 22.5,
+"p2o5_kg": 8.2,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 incl. dekberen — Rav-indeling gecorrigeerd 2026-10-13: indicatief - geen aparte waarde; gelijkgesteld aan zeugen"
+},
+{
+"prefix": "D3",
+"diersoort": "Vleesvarkens",
+"n_kg": 11.5,
+"p2o5_kg": 4.6,
+"mesttype": "drijfmest",
+"opm": "WUM 2023 — Rav-indeling gecorrigeerd 2026-10-13: stond als D2"
+},
+{
+"prefix": "E1",
+"diersoort": "Opfokhennen legrassen jonger dan 18 weken",
+"n_kg": 0.6,
+"p2o5_kg": 0.25,
+"mesttype": "vaste mest",
+"opm": "Indicatief gemiddelde — Rav-indeling gecorrigeerd 2026-10-13: indicatief - waarde voormalige regel overige kippen"
+},
+{
+"prefix": "E2",
+"diersoort": "Legkippen en (groot)ouderdieren legrassen",
+"n_kg": 0.73,
+"p2o5_kg": 0.32,
+"mesttype": "vaste mest",
+"opm": "WUM 2023 — Rav-indeling gecorrigeerd 2026-10-13: stond als E1 leghennen"
+},
+{
+"prefix": "E3",
+"diersoort": "Ouderdieren vleeskuikens in opfok",
+"n_kg": 0.6,
+"p2o5_kg": 0.25,
+"mesttype": "vaste mest",
+"opm": "Indicatief gemiddelde — Rav-indeling gecorrigeerd 2026-10-13: indicatief - waarde voormalige regel overige kippen"
+},
+{
+"prefix": "E4",
+"diersoort": "Ouderdieren vleeskuikens",
+"n_kg": 0.79,
+"p2o5_kg": 0.32,
+"mesttype": "vaste mest",
+"opm": "WUM 2023 — Rav-indeling gecorrigeerd 2026-10-13: stond als E3"
+},
+{
+"prefix": "E5",
+"diersoort": "Vleeskuikens",
+"n_kg": 0.47,
+"p2o5_kg": 0.18,
+"mesttype": "vaste mest",
+"opm": "WUM 2023 — Rav-indeling gecorrigeerd 2026-10-13: stond als E2"
+},
+{
+"prefix": "F",
+"diersoort": "Kalkoenen",
+"n_kg": 2.7,
+"p2o5_kg": 1.2,
+"mesttype": "vaste mest",
+"opm": "WUM 2023"
+},
+{
+"prefix": "G",
+"diersoort": "Eenden",
+"n_kg": 1.0,
+"p2o5_kg": 0.45,
+"mesttype": "vaste mest",
+"opm": "WUM 2023"
+},
+{
+"prefix": "H",
+"diersoort": "Nertsen",
+"n_kg": 0.55,
+"p2o5_kg": 0.24,
+"mesttype": "vaste mest",
+"opm": "WUM 2023"
+},
+{
+"prefix": "I",
+"diersoort": "Konijnen",
+"n_kg": 1.5,
+"p2o5_kg": 0.7,
+"mesttype": "vaste mest",
+"opm": "Indicatief CBS"
+},
+{
+"prefix": "J",
+"diersoort": "Parelhoenders",
+"n_kg": 0.5,
+"p2o5_kg": 0.22,
+"mesttype": "vaste mest",
+"opm": "Indicatief"
+},
+{
+"prefix": "K",
+"diersoort": "Paarden en pony's",
+"n_kg": 48.0,
+"p2o5_kg": 12.0,
+"mesttype": "vaste mest",
+"opm": "CBS 2023 indicatief"
+},
+{
+"prefix": "L",
+"diersoort": "Struisvogels",
+"n_kg": 10.0,
+"p2o5_kg": 4.5,
+"mesttype": "vaste mest",
+"opm": "Indicatief"
+}
+]
+}

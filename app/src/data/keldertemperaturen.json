@@ -1,0 +1,117 @@
+[
+{
+"site": "WLR1419 B1",
+"date": "2020-01-15",
+"T_pit": 12.4
+},
+{
+"site": "WLR1419 B1",
+"date": "2020-03-04",
+"T_pit": 11.5
+},
+{
+"site": "WLR1419 B1",
+"date": "2020-05-19",
+"T_pit": 12.2
+},
+{
+"site": "WLR1419 B1",
+"date": "2020-07-21",
+"T_pit": 15.0
+},
+{
+"site": "WLR1419 B1",
+"date": "2020-09-16",
+"T_pit": 17.6
+},
+{
+"site": "WLR1419 B1",
+"date": "2020-11-03",
+"T_pit": 15.5
+},
+{
+"site": "WLR1419 B2",
+"date": "2020-01-08",
+"T_pit": 10.7
+},
+{
+"site": "WLR1419 B2",
+"date": "2020-02-12",
+"T_pit": 9.4
+},
+{
+"site": "WLR1419 B2",
+"date": "2020-03-11",
+"T_pit": 11.0
+},
+{
+"site": "WLR1419 B2",
+"date": "2020-05-20",
+"T_pit": 12.3
+},
+{
+"site": "WLR1419 B2",
+"date": "2020-08-04",
+"T_pit": 17.2
+},
+{
+"site": "WLR1419 B2",
+"date": "2020-09-17",
+"T_pit": 16.5
+},
+{
+"site": "WLR1419 B2",
+"date": "2020-11-04",
+"T_pit": 14.1
+},
+{
+"site": "WLR1419 B2",
+"date": "2021-01-27",
+"T_pit": 8.6
+},
+{
+"site": "WLR1419 B2",
+"date": "2021-03-17",
+"T_pit": 9.2
+},
+{
+"site": "WLR1419 B2",
+"date": "2021-06-23",
+"T_pit": 15.2
+},
+{
+"site": "WLR1486 Nieuw Beerta",
+"date": "2021-08-04",
+"T_pit": 15.7
+},
+{
+"site": "WLR1486 Nieuw Beerta",
+"date": "2021-09-15",
+"T_pit": 17.9
+},
+{
+"site": "WLR1486 Nieuw Beerta",
+"date": "2021-10-06",
+"T_pit": 15.6
+},
+{
+"site": "WLR1486 Nieuw Beerta",
+"date": "2021-12-08",
+"T_pit": 12.2
+},
+{
+"site": "WLR1486 Nieuw Beerta",
+"date": "2022-02-09",
+"T_pit": 12.3
+},
+{
+"site": "WLR1486 Nieuw Beerta",
+"date": "2022-03-02",
+"T_pit": 11.8
+},
+{
+"site": "WLR1486 Nieuw Beerta",
+"date": "2022-03-30",
+"T_pit": 12.0
+}
+]

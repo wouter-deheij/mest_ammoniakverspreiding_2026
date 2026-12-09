@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Literatuur-PDF's (copyright van uitgevers) blijven lokaal
+*.pdf
+Emissies_Boer_2025/De_mest_kelder_Chemie/Manus - MestKelderLit/literatuur_mestkelders_fedbatch_v2.zip
+# Lokale runtime-bestanden en geheimen
+Emissies_Boer_2025/running_processes.json
+.env
+.env.*
+.claude/settings.local.json

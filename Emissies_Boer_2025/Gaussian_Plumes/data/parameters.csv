@@ -1,0 +1,9 @@
+name,timestamp,model_type,n_cows,emission_per_cow,wind_speed,source_height,stability_class,y_position,z_position,r_a,r_b,r_c,description
+Default_Melkvee,2024-01-01 12:00:00,Klassiek Gaussian Plume,550,0.000284,5.0,2.0,D,0,1,116,0,0,Standaard configuratie voor melkveestal
+Grote_Stal,2024-01-01 12:00:00,Gaussian Plume met Reflectie,1200,0.000284,4.0,5.0,D,0,1,116,0,0,Grote moderne stal met hoge nok
+Depositie_Scenario,2024-01-01 12:00:00,Gaussian Plume met Depositie,800,0.000284,3.0,3.0,E,0,1,116,10,50,Scenario met depositie op grasland
+Standaard_Melkvee,2025-07-29 07:44:52,Klassiek Gaussian Plume,550,0.000284,5.0,2.0,D,0,1,116,0,0,Standaard configuratie voor melkveestal
+Grote_Moderne_Stal,2025-07-29 07:44:52,Gaussian Plume met Reflectie,1200,0.000284,4.0,8.0,D,0,1,116,0,0,Grote moderne stal met hoge nok
+Depositie_Grasland,2025-07-29 07:44:52,Gaussian Plume met Depositie,800,0.000284,3.0,3.0,E,0,1,116,10,50,Scenario met depositie op grasland
+Standaar_120_koeien,2025-07-30 08:47:23,Gaussian Plume met Reflectie,120,0.00031,4.0,2.0,C,0,1,116,0,0,Typische emissiefactoren van 10 kg per koe en een gemiddelde stal van 120 koeien.
+Standaard_120_koeien,2025-07-30 08:47:29,Gaussian Plume met Reflectie,120,0.00031,4.0,2.0,C,0,1,116,0,0,Typische emissiefactoren van 10 kg per koe en een gemiddelde stal van 120 koeien.

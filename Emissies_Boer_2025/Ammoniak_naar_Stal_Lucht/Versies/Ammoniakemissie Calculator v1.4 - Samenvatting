@@ -1,0 +1,73 @@
+# Ammoniakemissie Calculator v1.4 - Samenvatting
+
+## 🎯 Doel
+Toevoegen van ontbrekende grafieken uit versie 1.1 aan versie 1.3.1 om versie 1.4 te maken met behoud van alle functionaliteit.
+
+## ✅ Toegevoegde Grafieken (uit v1.1)
+
+### 1. NH₃ Fractie (%) vs Dagen
+- **Beschrijving**: Toont het percentage NH₃ van totale TAN over tijd
+- **Implementatie**: Plotly line chart met percentage op y-as
+- **Waarde**: Inzicht in chemische evenwichten en pH-effecten
+
+### 2. Cumulatieve Emissie NH₃ (kg) vs Dagen  
+- **Beschrijving**: Toont oplopende totale emissie over de simulatieperiode
+- **Implementatie**: Plotly line chart met cumulatieve som
+- **Waarde**: Totaal overzicht van emissies voor rapportage
+
+### 3. Correlatie Analyses (Puntenwolken)
+#### a) Temperatuur vs Emissie per dag
+- **Beschrijving**: Scatter plot met trendlijn
+- **Implementatie**: Plotly scatter met OLS regressielijn
+- **Waarde**: Kwantificering temperatuureffect
+
+#### b) pH vs Emissie per dag
+- **Beschrijving**: Scatter plot met trendlijn  
+- **Implementatie**: Plotly scatter met OLS regressielijn
+- **Waarde**: Kwantificering pH-effect (exponentieel)
+
+## 🔧 Technische Implementatie
+
+### Grafiek Sectie Uitbreiding
+```python
+# Toegevoegd aan visualisatie sectie:
+- NH3_fractie_plot() 
+- cumulatieve_emissie_plot()
+- correlatie_temperatuur_plot()
+- correlatie_pH_plot()
+```
+
+### Dependencies
+- **statsmodels**: Voor OLS regressie trendlines
+- **numpy**: Voor cumulatieve berekeningen
+- **plotly**: Voor interactieve grafieken
+
+## 📊 Resultaat
+
+### Behouden Functionaliteiten
+- ✅ Alle diertypen (rundvee, varkens, kalveren)
+- ✅ Alle 4 input opties
+- ✅ PDF rapport generatie
+- ✅ CSV/JSON export
+- ✅ Parametervalidatie
+- ✅ Dierspecifieke voorinstellingen
+
+### Nieuwe Visualisaties
+- ✅ NH₃ fractie tijdreeks
+- ✅ Cumulatieve emissie curve
+- ✅ Temperatuur correlatie met R²
+- ✅ pH correlatie met R²
+
+## 🚀 Live Applicatie
+**URL**: https://8507-ieipvynp4k2lltdy20dez-8f0f802b.manusvm.computer
+
+## 📈 Versie Evolutie
+- **v1.1**: Basis functionaliteit + uitgebreide grafieken
+- **v1.2**: Generiek model (rundvee + varkens)
+- **v1.3**: Kalveren ondersteuning
+- **v1.3.1**: Varkens pH correctie
+- **v1.4**: Volledige grafiek integratie ✅
+
+## ✅ Status
+**VOLTOOID** - Versie 1.4 bevat alle gewenste functionaliteiten en grafieken uit versie 1.1, gecombineerd met alle verbeteringen uit latere versies.
+
